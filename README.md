@@ -36,7 +36,7 @@ O ambiente é executado via Docker:
 
 **Objetivo:** Criar três agentes especialistas conectados às suas bases e um classificador de intenção que roteia perguntas automaticamente.
 
-### 🧠 Agentes Especialistas [cite: 49]
+### 🧠 Agentes Especialistas
 * **Agente Economia:** Responde perguntas o cenário bancário brasileiro.
 * **Agente Saúde:** Responde perguntas sobre nutrição e o impacto na prevenção de doenças crônicas.
 * **Agente Tecnologia:** Responde perguntas de IA Generativa, software e inovação.
